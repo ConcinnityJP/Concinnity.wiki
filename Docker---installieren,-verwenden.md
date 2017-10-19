@@ -8,11 +8,17 @@ Docker ist eine virtuelle Maschine mit der Betriebssystemumgebungen in Container
 
 ## Download 
 [Docker Toolbox für Windows >=7](https://docs.docker.com/toolbox/toolbox_install_windows/)
+
 [Docker für Windows 10 x64 Professional/Enterprise](https://store.docker.com/editions/community/docker-ce-desktop-windows)
+
 [Docker Toolbox für ältere MacOs](https://docs.docker.com/toolbox/toolbox_install_mac/)
+
 [Docker für neuere MacOs](https://docs.docker.com/toolbox/toolbox_install_mac/)
+
 [Docker für Ubuntu Server](https://store.docker.com/editions/community/docker-ce-server-ubuntu)
+
 [Docker für Debian Server](https://store.docker.com/editions/community/docker-ce-server-debian)
+
 
 ## Installation
 Installationsmenü folgen, bei vollständiger Installation bleiben und Haken bei Oracle VM mit installieren setzen. Bei Sicherheitsnachfrage nach wegen Installation von Adaptern bestätigen.
